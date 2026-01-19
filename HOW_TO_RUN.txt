@@ -1,0 +1,11 @@
+# For Python 3
+python -m http.server
+
+# For Python 2
+python -m SimpleHTTPServer
+
+
+then got to the following address on Browser:
+http://localhost:8000
+
+then click on "public"

@@ -1,0 +1,43 @@
+#logo {
+    max-height: 75px; /* Decrease the max-height to make the logo smaller */
+    display: block; /* Ensures the logo is a block-level element */
+    margin-left: auto; /* These two margins are for horizontal centering */
+    margin-right: auto;
+}
+
+/* Status color coding */
+.status.free {
+    color: green;
+}
+
+.status.in-use {
+    color: red;
+}
+
+/* Bootstrap overrides or additional styles can be added here */
+.dropdown-btn {
+    cursor: pointer;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: none;
+    text-align: left;
+    width: 100%;
+    font-weight: bold;
+    margin-bottom: 10px; /* Space between buttons */
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default, can be toggled with JavaScript */
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* Toggle display of dropdown content */
+.dropdown-btn.active + .dropdown-content {
+    display: block; /* Show dropdown content when active */
+}
+
+
+@media (max-width: 768px) {
+
+}

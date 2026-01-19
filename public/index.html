@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Machines</title>
+    <link rel="stylesheet" href="styles.css">
+
+    
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AWS SDK for JavaScript -->
+    <script src="https://sdk.amazonaws.com/js/aws-sdk-2.813.0.min.js"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container text-center my-4">
+        <img src="Muscle_Logo.png" alt="Gainz Status Logo" id="logo"/>
+    </div>
+    </div>
+
+    <div id="main-container">
+        <div id="machines-container">
+            <!-- Search area for user to input machine name and search -->
+            <div id="searchArea">
+                <input type="text" id="searchInput" placeholder="Search for a machine...">
+                <button id="searchButton">Search</button>
+            </div>
+
+            <!-- Area where all muscle groups and their machines will be displayed -->
+            <div id="muscleGroups"></div>
+
+            <!-- Area to display machine recommendation -->
+            <div id="recommendation"></div>
+        </div>
+
+        <div id="history-container">
+            <!-- Area to display workout history -->
+            <div id="workoutHistory"></div>
+        </div>
+    </div>
+
+    <script type="module" defer src="script.js"></script>
+    <script type="module" defer src="muscle_focus.js"></script>
+</body>
+</html>

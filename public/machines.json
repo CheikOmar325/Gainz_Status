@@ -1,0 +1,23 @@
+[
+    {
+      "name": "Leg Press",
+      "muscle_group": "Legs",
+      "use_status": "free"
+    },
+    {
+      "name": "Squat Machine",
+      "muscle_group": "Legs",
+      "use_status": "free"
+    },
+    {
+      "name": "Bicep Curl",
+      "muscle_group": "Arms",
+      "use_status": "free"
+    },
+    {
+      "name": "Bench Press",
+      "muscle_group": "Pecs",
+      "use_status": "free"
+    }
+  ]
+  
